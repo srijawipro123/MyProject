@@ -1,0 +1,14 @@
+1. What is Java and why is it platform independent?
+Java is a high-level, object-oriented programming language designed to be simple, secure, and platform-independent. It is called platform-independent because Java programs are compiled into bytecode, which can run on any device that has a Java Virtual Machine (JVM), regardless of the underlying operating system.
+
+2. What is the difference between == and .equals() in Java?
+In Java, the == operator is used to compare memory references, meaning it checks whether two variables point to the same object. On the other hand, the .equals() method is used to compare the actual content or value of objects, making it more suitable for logical comparisons, especially with strings and objects.
+
+3. What is encapsulation in Java?
+Encapsulation is one of the fundamental concepts of object-oriented programming in Java. It refers to wrapping data (variables) and code (methods) into a single unit called a class while restricting direct access to the data. This is achieved using access modifiers like private and public, helping in data security and controlled access.
+
+4. What is inheritance in Java?
+Inheritance is a mechanism in Java where one class derives properties and behavior from another class. The main advantage of inheritance is code reusability, as the child class can use the methods and fields of the parent class, and also add its own features or modify existing ones.
+
+5. What is polymorphism in Java?
+Polymorphism means “many forms” and allows methods to perform different tasks based on the context. In Java, it is achieved through method overloading, where multiple methods have the same name with different parameters, and method overriding, where a subclass provides a specific implementation of a method already defined in its parent class.
